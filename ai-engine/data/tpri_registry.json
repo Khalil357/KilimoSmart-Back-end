@@ -1,0 +1,50 @@
+{
+  "activeIngredients": [
+    {
+      "name": "Emamectin benzoate",
+      "aliases": ["emamectin", "belt", "escort", "duduba-e", "proclaim"],
+      "type": "INSECTICIDE",
+      "targets": ["INSECT_PEST", "Fall Armyworm", "Viwavijeshi", "Tuta absoluta", "Kantangaze"],
+      "tpriStatus": "REGISTERED",
+      "bomba20L": "10g (5% WG) per 20L bomba | PHI: 14 days"
+    },
+    {
+      "name": "Chlorantraniliprole",
+      "aliases": ["coragen", "ampligo", "voliam"],
+      "type": "INSECTICIDE",
+      "targets": ["INSECT_PEST", "Tuta absoluta", "Kantangaze", "Fall Armyworm", "Viwavijeshi"],
+      "tpriStatus": "REGISTERED",
+      "bomba20L": "10-15ml per 20L bomba | PHI: 3-7 days"
+    },
+    {
+      "name": "Mancozeb",
+      "aliases": ["dithane", "ivory", "ridomil", "metalaxyl", "victory"],
+      "type": "FUNGICIDE",
+      "targets": ["FUNGAL", "Late Blight", "Bakajani", "Bean Rust", "Ukungu"],
+      "tpriStatus": "REGISTERED",
+      "bomba20L": "50g per 20L bomba | PHI: 7 days"
+    },
+    {
+      "name": "Copper Oxychloride",
+      "aliases": ["copper", "coboxy", "funguran"],
+      "type": "FUNGICIDE",
+      "targets": ["FUNGAL", "BACTERIAL", "Bakajani", "Bean Rust"],
+      "tpriStatus": "REGISTERED",
+      "bomba20L": "50g per 20L bomba | PHI: 7 days"
+    },
+    {
+      "name": "Cypermethrin / Lambda-cyhalothrin",
+      "aliases": ["karate", "duduba", "cypermethrin", "lambda"],
+      "type": "PYRETHROID_INSECTICIDE",
+      "targets": ["Aphids", "Thrips", "General insects"],
+      "tpriStatus": "REGISTERED_WITH_RESISTANCE_NOTE",
+      "resistanceWarningSw": "Kantangaze (Tuta absoluta) ana usugu mkubwa kwa Pyrethroids za kawaida—usipoteze pesa kama tatizo ni Kantangaze!",
+      "resistanceWarningEn": "Tuta absoluta has high resistance to basic pyrethroids—avoid wasting money on them for tomato leafminer!",
+      "bomba20L": "15-20ml per 20L bomba | PHI: 7-14 days"
+    }
+  ],
+  "counterfeitRedFlags": [
+    "kopo", "bila lebo", "no label", "feki", "fake", "imefutika", "expired",
+    "imeshonwa", "restitched", "rangi inatoka", "dye rubs", "hakuna tosci", "no tosci", "no tpri"
+  ]
+}

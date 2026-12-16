@@ -31,3 +31,12 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Local Secrets ###
+.env
+src/main/resources/application-local.properties
+
+### Python AI Engine ###
+ai-engine/.venv/
+ai-engine/**/__pycache__/
+ai-engine/models/*.onnx
